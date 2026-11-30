@@ -782,6 +782,83 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
     line-height: 2;
   }
 
+  /* ===== LP SPECIAL OFFER ===== */
+  .price-lp-offer {
+    font-size: 0.78rem;
+    color: var(--text);
+    margin: -12px 0 24px;
+    letter-spacing: 0.04em;
+    line-height: 1.8;
+  }
+  .price-lp-offer s {
+    color: var(--muted);
+  }
+  .price-lp-offer strong {
+    color: var(--gold);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .price-lp-tag {
+    display: block;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+  }
+  .price-lp-offer--dark {
+    color: rgba(250,248,245,0.85);
+  }
+  .price-lp-offer--dark s {
+    color: rgba(250,248,245,0.5);
+  }
+  .price-bonus {
+    max-width: 1000px;
+    margin: 48px auto 0;
+    padding: 40px 32px;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    text-align: center;
+  }
+  .price-bonus-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .price-bonus-title {
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+  .price-bonus-title span {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 1.35rem;
+  }
+  .price-bonus-title em {
+    font-style: normal;
+    color: var(--gold);
+    font-size: 1.7rem;
+    margin: 0 4px;
+  }
+  .price-bonus-text {
+    font-size: 0.88rem;
+    line-height: 2;
+    max-width: 720px;
+    margin: 0 auto 16px;
+  }
+  .price-bonus-note {
+    font-size: 0.72rem;
+    color: var(--muted);
+    line-height: 1.9;
+  }
+  @media (max-width: 768px) {
+    .price-bonus { padding: 32px 20px; }
+    .price-bonus-title { font-size: 0.95rem; }
+    .price-bonus-title span { font-size: 1.15rem; }
+  }
+
   /* ===== COMPARISON ===== */
   .comparison {
     background: var(--white);
@@ -1699,6 +1776,7 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
       <p class="price-plan" style="color:rgba(250,248,245,0.5)">REGULAR</p>
       <div class="price-amount"><sup>¥</sup>17,600</div>
       <p class="price-unit" style="color:rgba(250,248,245,0.5)">税込 / 全身 1回</p>
+      <p class="price-lp-offer price-lp-offer--dark"><span class="price-lp-tag">このページからのご予約限定</span>2・3回目は <s>¥17,600</s> → <strong>¥12,100</strong></p>
       <div class="price-divider" style="background:rgba(201,168,76,0.3)"></div>
       <p class="price-note" style="color:rgba(250,248,245,0.6)">
         2回目以降<br>
@@ -1710,6 +1788,7 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
       <p class="price-plan">WEEKDAY</p>
       <div class="price-amount"><sup>¥</sup>14,960</div>
       <p class="price-unit">税込 / 全身 1回</p>
+      <p class="price-lp-offer"><span class="price-lp-tag">このページからのご予約限定</span>2・3回目は <s>¥14,960</s> → <strong>¥9,460</strong></p>
       <div class="price-divider"></div>
       <p class="price-note">
         平日限定プラン<br>
@@ -1723,6 +1802,12 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
     ※ 卒業目安：12回（個人差・満足度により変動）<br>
     ※ 料金はすべて税込表示
   </p>
+  <div class="price-bonus reveal">
+    <p class="price-bonus-label">LP Special</p>
+    <h3 class="price-bonus-title">このページからのご予約限定｜つづけトク特典<br><span>総額最大<em>¥22,000</em>お得</span></h3>
+    <p class="price-bonus-text">このページからご予約の方限定｜2回目・3回目が各¥5,500 OFF（通常¥17,600→¥12,100／平日¥14,960→¥9,460）。さらに定額制にご入会の方は入会金¥11,000→0円。あわせて総額最大¥22,000お得。</p>
+    <p class="price-bonus-note">※2回目・3回目の割引は初回ご来店から3ヶ月以内にご利用ください。<br>※2回目・3回目のご来店時に、かんざし予約履歴で確認します。</p>
+  </div>
 </section>
 
 <!-- COMPARISON -->
@@ -1903,7 +1988,7 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">予約はどこからできますか？</div>
-      <div class="faq-a">キャンペーン専用ページからご予約いただけます。お気軽にお申し込みください。
+      <div class="faq-a">ご予約は予約専用ページから受け付けています。
         <a href="https://instagram.kanzashi.com/l/1bQfb966coG/kirei" onclick="fbq('trackCustom','ReservationClick')" target="_blank" rel="noopener" class="btn-reserve">初回¥4,980で予約する</a>
       </div>
     </div>
