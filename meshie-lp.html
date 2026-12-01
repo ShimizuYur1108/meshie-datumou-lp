@@ -348,9 +348,11 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
     display: block;
     width: 100%;
     max-width: 520px;
-    height: min(calc(100vh - 200px), 125vw, 650px);
-    height: min(calc(100svh - 200px), 125vw, 650px);
-    min-height: 260px;
+    width: min(100%, 520px, calc((100vh - 200px) * 0.8));
+    width: min(100%, 520px, calc((100svh - 200px) * 0.8));
+    min-width: 260px;
+    height: auto;
+    aspect-ratio: 1122 / 1402;
     margin: 0 auto;
     object-fit: cover;
     object-position: center top;
