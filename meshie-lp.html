@@ -460,6 +460,122 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
   }
 
   /* ===== STRENGTHS ===== */
+  /* ===== FV 特典ボックス ===== */
+  .fv-bonus {
+    max-width: 360px;
+    margin: 14px auto 0;
+    padding: 16px 16px 14px;
+    background: var(--white);
+    border: 1px solid var(--gold);
+    text-align: center;
+  }
+  .fv-bonus-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    line-height: 1.6;
+  }
+  .fv-bonus-total {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 2px 0 10px;
+  }
+  .fv-bonus-total em {
+    font-style: normal;
+    color: var(--gold);
+    font-size: 1.4rem;
+    margin: 0 2px;
+  }
+  .fv-bonus-list {
+    list-style: none;
+    border-top: 1px solid rgba(201,168,76,0.25);
+    text-align: left;
+  }
+  .fv-bonus-list li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0 8px;
+    padding: 8px 2px;
+    border-bottom: 1px solid rgba(201,168,76,0.25);
+    font-size: 0.78rem;
+  }
+  .fv-bonus-list strong {
+    font-size: 0.9rem;
+    color: var(--black);
+  }
+  .fv-bonus-list small {
+    flex-basis: 100%;
+    font-size: 0.66rem;
+    color: var(--muted);
+  }
+  .fv-bonus-cond {
+    margin-top: 10px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    line-height: 1.6;
+  }
+  .fv-bonus-note {
+    margin-top: 6px;
+    font-size: 0.64rem;
+    color: var(--muted);
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  /* ===== 根拠ミニ帯 ===== */
+  .proof-band {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 760px;
+    margin: 0 0 64px;
+    border-top: 1px solid rgba(201,168,76,0.3);
+    border-bottom: 1px solid rgba(201,168,76,0.3);
+  }
+  .proof-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 18px 8px;
+    text-align: center;
+  }
+  .proof-item + .proof-item {
+    border-left: 1px solid rgba(201,168,76,0.3);
+  }
+  .proof-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem;
+    line-height: 1.1;
+    color: var(--gold);
+  }
+  .proof-num small {
+    font-size: 0.9rem;
+    margin-left: 2px;
+  }
+  .proof-num--text {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 6px 0 2px;
+  }
+  .proof-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    color: var(--text);
+    line-height: 1.5;
+  }
+  @media (max-width: 768px) {
+    .proof-band { margin-bottom: 48px; }
+    .proof-item { padding: 14px 4px; }
+    .proof-num { font-size: 1.5rem; }
+    .proof-num--text { font-size: 0.85rem; }
+    .proof-label { font-size: 0.62rem; letter-spacing: 0; }
+  }
+
   .strengths {
     background: var(--white);
   }
@@ -1659,6 +1775,16 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
   <div class="hero-fv-info">
     <p class="hero-fv-text">全身脱毛 初回¥4,980（税込）｜福井市高木中央</p>
     <a href="https://instagram.kanzashi.com/l/1bQfb966coG/kirei" onclick="fbq('trackCustom','ReservationClick')" target="_blank" rel="noopener" class="btn-reserve">初回¥4,980で予約する</a>
+    <div class="fv-bonus">
+      <p class="fv-bonus-title">このページからのご予約限定｜つづけトクトク特典</p>
+      <p class="fv-bonus-total">総額最大<em>¥22,000</em>お得</p>
+      <ul class="fv-bonus-list">
+        <li><span>2回目・3回目</span><strong>各¥5,500 OFF</strong><small>通常¥17,600→¥12,100／平日¥14,960→¥9,460</small></li>
+        <li><span>定額制の入会金</span><strong>¥11,000→¥0</strong></li>
+      </ul>
+      <p class="fv-bonus-cond">このページからご予約のうえ、定額制にご入会の方限定</p>
+      <p class="fv-bonus-note">※2回目・3回目の割引は、初回ご来店から3ヶ月以内にご利用ください。<br>※ご入会時に、予約履歴で確認します。</p>
+    </div>
   </div>
 </section>
 
@@ -1676,6 +1802,11 @@ src="https://www.facebook.com/tr?id=599181942993725&ev=PageView&noscript=1"/></n
 
 <!-- STRENGTHS -->
 <section class="strengths">
+  <div class="proof-band reveal">
+    <div class="proof-item"><span class="proof-num">6〜11<small>J</small></span><span class="proof-label">高出力</span></div>
+    <div class="proof-item"><span class="proof-num">12<small>回</small></span><span class="proof-label">卒業目安</span></div>
+    <div class="proof-item"><span class="proof-num proof-num--text">全身90分</span><span class="proof-label">顔・VIO込み／完全個室</span></div>
+  </div>
   <div class="strengths-header reveal">
     <p class="section-label">Why Meshie</p>
     <h2 class="section-title">選ばれる<em>3つ</em>の理由</h2>
